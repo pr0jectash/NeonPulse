@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=NeonPulse
+Comment=Cyberpunk system resource monitor
+Exec=/usr/bin/env QT_QPA_PLATFORM=xcb @PYTHON@ @MAIN@
+Path=@ROOT@
+Icon=@ROOT@/assets/icons/app_icon.png
+Terminal=false
+Categories=System;Monitor;
+StartupWMClass=NeonPulse

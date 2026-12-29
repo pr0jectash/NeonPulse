@@ -1,0 +1,16 @@
+[project]
+name = "neonpulse"
+version = "0.1.0"
+description = "PySide6で作ったLinux向けデスクトップリソースモニター"
+readme = { file = "README.MD", content-type = "text/markdown" }
+license = { file = "LICENSE" }
+requires-python = ">=3.13,<3.14"
+dependencies = [
+    "psutil==7.2.2",
+    "PySide6==6.11.2",
+    "python-dotenv==1.2.5",
+]
+
+# ソースから main.py を直接起動するアプリ
+[tool.uv]
+package = false
