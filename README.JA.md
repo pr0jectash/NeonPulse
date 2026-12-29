@@ -1,6 +1,6 @@
 # NeonPulse
 
-[English](README.MD) | 日本語
+[English](README.md) | 日本語
 
 LinuxのサブモニターにPCの状態を表示する、PythonとPySide6のデスクトップアプリです。
 画面を作り替えながら、センサーの値がグラフやメーターになるまでを追える教材として公開しています。

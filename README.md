@@ -1,6 +1,6 @@
 # NeonPulse
 
-English | [日本語](README.JA.MD)
+English | [日本語](README.JA.md)
 
 NeonPulse is a Python and PySide6 desktop app that displays Linux system stats on a second monitor. It doubles as a hands-on learning project. Change the layout and follow a sensor reading all the way to a graph or gauge.
 
